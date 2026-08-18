@@ -124,4 +124,4 @@ Released under the [MIT License](LICENSE).
 
 ## Maintainer
 
-Ahmed Abdelghani — Director of Marketing, Public Relations and Social Media at Virgin Mobile. GitHub: `@ahmedabdelghani23`.
+Ahmed Abdelghani — Director of Marketing, Public Relations and Social Media at Virgin Mobile. GitHub: [`@eldoblo`](https://github.com/eldoblo).
